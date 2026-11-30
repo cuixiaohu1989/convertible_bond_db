@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-27T18:51:19+00:00",
-  "today": "2026-11-27",
+  "generated_at": "2026-11-30T21:54:12+00:00",
+  "today": "2026-11-30",
   "today_covered": true,
-  "last_source": "tencent_fallback",
-  "last_update": "2026-11-27T18:51:19+00:00",
+  "last_source": "eastmoney",
+  "last_update": "2026-11-30T21:54:12+00:00",
   "reason": "ok",
-  "total_days": 67
+  "total_days": 68
 }
